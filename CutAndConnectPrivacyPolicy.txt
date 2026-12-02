@@ -1,0 +1,34 @@
+Privacy Policy for Cut and Connect
+Effective Date: December 2, 2026
+
+Pavan ("we," "our," or "us") built Cut and Connect as an offline/casual Android game built with libGDX. This Privacy Policy explains how information is handled when you play the game.
+
+1. Information We Do Not Collect
+Cut and Connect does not collect, transmit, store on external servers, sell, or share any personal information or user data. Specifically, the game does not collect:
+
+Names, email addresses, account credentials, or contact details
+
+Precise or approximate location data
+
+Device identifiers, advertising IDs (AAID), IP addresses, or telemetry/analytics data
+
+Photos, media files, contacts, or data from other apps on your device
+
+2. Local Gameplay Data
+Any game progress, settings, or puzzle states are stored locally on your device solely for gameplay functionality and are not sent to us or any third party.
+
+3. Third-Party Services and SDKs
+Cut and Connect does not integrate third-party advertising networks, analytics SDKs, or cloud backend services that collect user data. Note that the Google Play Store (or any app store where you download the game) operates under its own privacy policy and terms for distribution, billing, or platform-level diagnostics.
+
+4. Children's Privacy
+Because Cut and Connect does not collect any personal information from anyone, including children, no personal data is gathered from users under the age of 13 (or the applicable age of digital consent in your region).
+
+5. Changes to This Privacy Policy
+We may update this Privacy Policy from time to time if features or legal requirements change. Any updates will be posted on this page with a revised Effective Date.
+
+6. Contact Us
+If you have questions or concerns about this Privacy Policy, contact us at:
+
+Developer: Pavan
+
+Email: darchorsetech@gmail.com

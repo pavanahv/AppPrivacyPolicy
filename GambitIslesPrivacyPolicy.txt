@@ -1,0 +1,26 @@
+Gambit Isles – Privacy Policy
+Updated December 2026
+
+In short
+Gambit Isles has no accounts and never asks for your name, email address or contacts. Your progress (levels, stars, records, pinned games and settings) is stored only on your device and is deleted when you uninstall the app.
+
+Usage statistics
+If usage statistics are on, the app sends Google Analytics for Firebase short events such as which game you open, when a match starts and ends, and levels completed. Firebase also records an app-instance ID, device model, operating system and app version, language, approximate country from your IP address, and session length. We use this only to learn which games people enjoy and to fix problems. Turn it off at any time in Settings.
+
+Advertising
+The app may show ads between matches through Google AdMob. When ads are shown, Google may use your device's advertising ID, IP address and device information to deliver, limit and measure ads. Where the law requires it, the app asks for your consent first. You can reset your advertising ID or opt out of personalised ads in your device's Google settings.
+
+Reminders
+Daily reminders are scheduled on your device and work offline; nothing is sent anywhere. Turn them off in Settings or in your device's notification settings.
+
+Google Play
+In-app updates and the in-app rating card are provided by Google Play. Google processes this data under its own privacy policy: policies.google.com/privacy.
+
+Sharing
+We do not sell your data. The data described here is processed by Google as our service provider and is not shared with anyone else.
+
+Children
+The app is not directed at children under 13 and does not knowingly collect personal information from them.
+
+Contact
+For questions or deletion requests, use the developer contact on the app's Google Play page.
